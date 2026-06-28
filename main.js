@@ -201,12 +201,17 @@ const createTextElement = (tagName, testId, textContent, className) => {
  * @param {EventListener} onClick - Fungsi yang dijalankan saat tombol diklik.
  * @returns {HTMLButtonElement} Elemen tombol.
  */
-const createActionButton = (label, testId, onClick) => {
+const createActionButton = (label, onClick, testId = null) => {
   const button = document.createElement('button');
+
   button.type = 'button';
-  button.setAttribute('data-testid', testId);
   button.className = 'tracker-transaction-item__btn';
   button.textContent = label;
+
+  if (testId) {
+    button.setAttribute('data-testid', testId);
+  }
+
   button.addEventListener('click', onClick);
 
   return button;
@@ -320,15 +325,26 @@ const createTransactionItem = (transaction) => {
   const actions = document.createElement('div');
   actions.className = 'tracker-transaction-item__actions';
 
-  const editTypeButton = createActionButton('Ubah Tipe', 'transactionItemEditTypeButton', () => {
-    toggleTransactionType(transaction.id);
-  });
-  const editButton = createActionButton('Edit', 'transactionItemEditButton', () => {
-    editTransaction(transaction.id);
-  });
-  const deleteButton = createActionButton('Hapus', 'transactionItemDeleteButton', () => {
-    deleteTransaction(transaction.id);
-  });
+  const editTypeButton = createActionButton(
+    'Ubah Tipe',
+    () => {
+      toggleTransactionType(transaction.id);
+    },
+    'transactionItemEditTypeButton'
+  );
+  const editButton = createActionButton(
+    'Edit',
+    () => {
+      editTransaction(transaction.id);
+    }
+  );
+  const deleteButton = createActionButton(
+    'Hapus',
+    () => {
+      deleteTransaction(transaction.id);
+    },
+    'transactionItemDeleteButton'
+  );
 
   actions.append(editTypeButton, editButton, deleteButton);
   right.append(amount, actions);
