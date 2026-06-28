@@ -1,54 +1,61 @@
-# Expense Tracker App — Starter Project
+# Catat.in
 
-Selamat datang di *starter project* submission kelas **Front-End Web Pemula**! 🎉
+Catat.in is a modern personal finance tracker built with HTML, CSS, and Vanilla JavaScript. It provides a simple and intuitive way to record daily income and expenses while offering a clean Neo Brutalism interface and local data persistence through the Web Storage API.
 
-Proyek ini sudah dilengkapi dengan tampilan HTML dan CSS yang siap pakai. Tugas Anda adalah melengkapi logika JavaScript-nya di berkas `main.js` agar aplikasi berfungsi sepenuhnya.
+## Features
 
----
+* Record income and expense transactions
+* Real-time financial dashboard with total balance, income, and expenses
+* Edit, delete, and change transaction types
+* Instant transaction search by title
+* Automatic data persistence using Local Storage
+* Dynamic interface powered by DOM manipulation
+* Custom Event-based UI updates
+* Responsive layout optimized for desktop and mobile devices
+* Modern Neo Brutalism design
 
-## Struktur Berkas
+## Tech Stack
 
+* HTML5
+* CSS3
+* Vanilla JavaScript (ES6+)
+* DOM Manipulation
+* Web Storage API
+
+## Project Structure
+
+```text
+.
+├── index.html
+├── style.css
+├── main.js
+└── README.md
 ```
-expense-tracker-starter-project/
-├── index.html   ← Struktur halaman (jangan diubah, kecuali bagian greeting)
-├── style.css    ← Tampilan visual (bebas dimodifikasi untuk portofolio)
-├── main.js      ← Tempat Anda menulis seluruh logika JavaScript
-└── README.md    ← Panduan ini
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/catatin.git
 ```
 
----
+Open the project directory:
 
-## Cara Menjalankan Proyek
+```bash
+cd catatin
+```
 
-Proyek ini adalah HTML statis, sehingga tidak memerlukan instalasi apapun.
+Run the application by opening `index.html` directly in your browser or using a local development server such as Live Server.
 
-**Opsi 1 (Disarankan):** Gunakan ekstensi **Live Server** di VS Code.
-1. Klik kanan pada `index.html`
-2. Pilih **"Open with Live Server"**
-3. Browser akan terbuka otomatis di `http://127.0.0.1:5500`
+## Live Demo
 
-**Opsi 2:** Buka langsung berkas `index.html` di browser (klik dua kali dari File Explorer).
+https://catatin-app.netlify.app
 
----
+## Author
 
-## Mulai dari Mana?
+**Annur Musthofa**
 
-1. **Buka `index.html`**, temukan komentar `TODO` di bagian atas dan ganti teks `Siswa Front-End` dengan nama lengkap serta username Dicoding Anda.
-2. **Buka `main.js`**, baca semua komentar `TODO` dari atas ke bawah. Setiap TODO menunjukkan satu bagian logika yang perlu Anda tulis.
-3. Mulai dari TODO berlabel `[Basic]`, kemudian lanjut ke `[Skilled]` dan `[Advanced]` sesuai target nilai Anda.
+## License
 
----
-
-## Catatan Penting
-
-- **Atribut `data-testid`** pada elemen-elemen di `index.html` digunakan oleh sistem penilaian untuk memverifikasi struktur aplikasi Anda. Pastikan nilai atribut ini tidak berubah saat Anda membuat elemen kartu transaksi via JavaScript.
-- **Atribut `id`** seperti `incomeList`, `expenseList`, dan `transactionForm` juga digunakan oleh JavaScript. Pastikan nilainya tidak berubah.
-- Anda **bebas mengubah** warna, font, layout, dan styling di `style.css` untuk membuat tampilan yang unik dan personal.
-
----
-
-## Cara Mengumpulkan
-
-1. Pastikan semua fitur sudah berjalan dengan baik di browser.
-2. Kompres seluruh folder proyek menjadi satu berkas **ZIP**.
-3. Unggah berkas ZIP tersebut ke halaman submission di platform Dicoding.
+This project is licensed under the MIT License.
