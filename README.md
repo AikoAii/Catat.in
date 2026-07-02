@@ -37,7 +37,7 @@ Catat.in is a modern personal finance tracker built with HTML, CSS, and Vanilla 
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/catatin.git
+git clone https://github.com/AikoAii/catatin.git
 ```
 
 Open the project directory:
