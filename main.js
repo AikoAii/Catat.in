@@ -2,7 +2,6 @@
  * ========================================================
  * Expense Tracker App - main.js
  * ========================================================
- * Tulis seluruh kode JavaScript kamu di sini.
  */
 
 const STORAGE_KEY = 'expense-tracker-transactions';
